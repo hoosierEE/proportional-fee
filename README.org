@@ -1,0 +1,5 @@
+#+title: Proportional Fee Split
+
+Splits the value in the =Fee= column based on the proportion of each item's cost.
+
+The initial method here uses something close to but not exactly like [[https://en.wikipedia.org/wiki/Largest_remainder_method][Largest Remainder]] rounding.
